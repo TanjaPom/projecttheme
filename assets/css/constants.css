@@ -1,0 +1,41 @@
+/*
+ * Constants
+ *
+ * Keep colors and reusable theme values here.
+ */
+:root {
+  --theme-color-primary: #5E2B20;
+  --theme-color-primary-hover: #916656;
+  --theme-color-secondary: #B17F66;
+  --theme-color-secondary-hover: #C8A695;
+  --theme-color-tertiary-dark: #451F17;
+  --theme-background-brand-default: #FFFFFF;
+  --theme-background-brand-dark: #451F17;
+  --theme-color-body: #000000;
+  --theme-color-body-secondary: #451F17;
+  --theme-color-heading: #FFFFFF;
+  --theme-color-disabled: #B3b3b3;
+  
+
+  --theme-font-body: 'Jost', Arial, sans-serif;
+  --theme-font-heading: 'Just Me Again Down Here', Arial, handwriting;
+
+  --theme-background-color: var(--theme-background-brand-default);
+  
+  --theme-fe-font-size-small: 14px;
+  --theme-fe-font-size-base: 16px;
+  --theme-fe-font-size-subheading: 20px;  
+  --theme-fe-font-size-heading: 24px;  
+  --theme-fe-font-size-quote: 32px;
+  --theme-fe-font-size-heading-composition-small: 40px;
+  --theme-fe-font-size-heading-composition-big: 48px;
+  --theme-fe-font-size-heading-small: 72px;
+  --theme-fe-font-size-heading-big: 116px;
+
+
+  --theme-line-height-base: 1.4;
+  --theme-line-height-heading: 0.95;
+  --theme-line-height-subheading: 1.2;
+
+;  
+}

@@ -1,0 +1,136 @@
+/*
+ * Typography
+ */
+
+ @font-face {
+  font-display: swap;
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/jost-v20-latin-regular.woff2') format('woff2'),
+ }
+
+ @font-face {
+  font-display: swap;
+  font-family: 'Jost';
+  font-style: bold;
+  font-weight: 600;
+  src: url('../fonts/jost-v20-latin-600.woff2') format('woff2'),
+ }
+
+ @font-face {
+  font-display: swap;
+  font-family: 'Just Me Again Down Here';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../assets/fonts/just-me-again-down-here-v25-latin-regular.woff2') format('woff2'),
+ }
+
+
+
+html,
+body {
+  font-family: var(--theme-font-body);
+  font-size: var(--theme-fe-font-size-small);
+  font-weight: 400;
+  line-height: var(--theme-line-height-base);
+  color: var(--theme-color-body);
+}
+/*Change font size on larger screens */
+@media (min-width: 769px) {
+  html,
+  body {
+    font-size: var(--theme-fe-font-size-base);
+  }
+}
+/* extra bold für einzelne Absätze, unabhängig von der Breite */
+.text-bold {
+  font-weight: 600;
+}
+
+
+h1 /*title hero*/ {
+   font-family: var(--theme-font-heading);
+  font-size: var(--theme-fe-font-size-heading-small);
+  font-weight: 400;
+  line-height: var(--theme-line-height-heading);
+  color: var(--theme-color-heading);
+} 
+@media /*title hero big*/ (min-width: 769px) {
+  h1 {
+    font-size: var(--theme-font-size-heading-big);
+  }
+}
+
+
+h2 /*title composition*/ {
+   font-family: var(--theme-font-heading);
+  font-size: var(--theme-fe-font-size-heading-composition-small);
+  font-weight: 400;
+  line-height: var(--theme-line-height-heading);
+  color: var(--theme-color-body);
+}  
+@media /*title composition big*/ (min-width: 769px) {
+  h2{
+    font-size: var(--theme-fe-font-size-heading-composition-big);
+  }
+}
+
+
+h3 /*quote big*/ {
+   font-family: var(--theme-font-body);
+  font-size: var( --theme-fe-font-size-quote);
+  font-weight: 400;
+  line-height: var(--theme-line-height-subheading);
+  color: var(--theme-color-body);
+}
+
+
+h4 /*heading*/ {
+  font-family: var(--theme-font-body);
+  font-size: var( --theme-fe-font-size-heading);
+  font-weight: 600;
+  line-height: var(--theme-line-height-subheading);
+  color: var(--theme-color-body);
+}
+
+h5 /*subheading*/ {
+  font-family: var(--theme-font-body);
+  font-size: var( --theme-fe-font-size-subheading);
+  font-weight: 400;
+  line-height: var(--theme-line-height-subheading);
+  color: var(--theme-color-body);
+}
+/* color bron for links on home screen */
+@media (min-width: 769px) {
+  h5 {
+    font-weight: 600;
+  }
+}
+
+
+
+h6,
+
+a,
+a:hover,
+a:focus,
+a:active {
+  color: inherit;
+  text-decoration: none;
+}
+
+.intro-kicker {
+  letter-spacing: 0.08em;
+  opacity: 0.75;
+}
+
+.intro-title {
+  line-height: 1.1;
+}
+
+.intro-text {
+  font-size: 1.6rem;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
