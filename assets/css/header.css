@@ -14,6 +14,22 @@ header {
   padding: 1rem;
 }
 
+body:has(.hero-1) .site-header {
+  background-color: transparent;
+  color: #fff;
+  left: 0;
+  position: absolute;
+  top: 0;
+}
+
+body:has(.hero-1) .site-header .main-menu li a:hover {
+  color: #fff;
+}
+
+body:has(.hero-1) #site-navigation .main-menu .btn-cta > a {
+  color: var(--theme-color-primary);
+}
+
 
 @media (min-width: 767px) {
   header {

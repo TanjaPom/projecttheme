@@ -4,6 +4,7 @@
 function _custom_theme_register_menu() {
     register_nav_menus(
         array(
+            'menu-1'    => __( 'Menu 1' ),
             'menu-main' => __( 'Menu principal' ),
             'menu-footer' => __( 'Menu footer' ),
         )

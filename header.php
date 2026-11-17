@@ -21,7 +21,7 @@
         <button
           class="menu-toggle"
           type="button"
-          aria-controls="menu-main"
+          aria-controls="menu-1"
           aria-expanded="false"
         >
           <span class="menu-toggle-label"><?php esc_html_e( 'Menu', 'textdomaintomodify' ); ?></span>
@@ -34,10 +34,11 @@
         <?php
         wp_nav_menu(
           array(
-            'theme_location' => 'menu-main',
-            'menu_id'        => 'menu-main',
-            'menu_class'     => 'main-menu',
-            'container_class' => 'main-menu-container',
+            'theme_location' => 'menu-1',
+            'menu_id'        => 'menu-1',
+            'container'      => false,
+            'menu_class'     => 'main-menu navbar-nav',
+            'fallback_cb'     => false,
           )
         );
         ?>

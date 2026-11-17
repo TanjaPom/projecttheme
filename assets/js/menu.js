@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   const navigation = document.querySelector('#site-navigation');
   const toggle = navigation?.querySelector('.menu-toggle');
-  const menu = navigation?.querySelector('.main-menu-container');
+  const menu = navigation?.querySelector('.main-menu');
 
   if (!navigation || !toggle || !menu) {
     return;
