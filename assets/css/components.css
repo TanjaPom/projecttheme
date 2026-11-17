@@ -5,6 +5,60 @@
   display: block;
 }
 
+/*** Content Section 1 ***/
+
+.content-section-1 {
+  border: 1px solid var(--theme-color-primary);
+}
+
+.content-section-1__content {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem;
+}
+
+.content-section-1__number {
+  font-size: var(--theme-fe-font-size-base);
+}
+
+.content-section-1__title {
+  font-size: var(--theme-fe-font-size-heading-composition-big);
+}
+
+.content-section-1__description {
+  max-width: 34rem;
+}
+
+.content-section-1__data {
+  font-weight: 600;
+}
+
+.content-section-1__media {
+  border-left: 1px solid var(--theme-color-primary);
+  min-height: 20rem;
+}
+
+.content-section-1__image {
+  display: block;
+  height: 100%;
+  min-height: 20rem;
+  object-fit: cover;
+  width: 100%;
+}
+
+@media (max-width: 767.98px) {
+  .content-section-1__content {
+    padding: 2rem;
+  }
+
+  .content-section-1__media {
+    border-left: 0;
+    border-top: 1px solid var(--theme-color-primary);
+  }
+}
+
 /*** Button ***/
 
 .btn-primary,
