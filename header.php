@@ -34,9 +34,10 @@
         <?php
         wp_nav_menu(
           array(
-            'theme_location' => 'menu-1',
-            'menu_id'        => 'menu-1',
+            'menu_id'        => 'menu-main',
+            'theme_location' => 'menu-main',
             'container'      => false,
+            'container_class' => 'main-menu-container',
             'menu_class'     => 'main-menu navbar-nav',
             'fallback_cb'     => false,
           )
