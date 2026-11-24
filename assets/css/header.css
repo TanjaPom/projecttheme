@@ -16,10 +16,21 @@ header {
 
 body:has(.hero-1) .site-header {
   background-color: transparent;
-  color: var(--theme-color-body);
+  color: #fff;
   left: 0;
   position: absolute;
   top: 0;
+}
+
+body:has(.hero-1) .site-header .main-menu {
+  align-items: center;
+}
+
+body:has(.hero-1) .site-header .main-menu li a {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  text-align: center;
 }
 
 body:has(.hero-1) .site-header .main-menu li a:hover {
