@@ -58,6 +58,81 @@
 
 /*** Content Section 1 ***/
 
+.coffee-beans-workshops {
+  border: 1px solid var(--theme-color-primary);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  margin: clamp(2rem, 4vw, 3.5rem) auto;
+  min-height: 21rem;
+  overflow: hidden;
+  width: calc(100% - clamp(4rem, 10vw, 9.5rem));
+}
+
+.coffee-beans-workshops__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3.5rem 2.5rem 3.25rem clamp(3.5rem, 6vw, 5.25rem);
+}
+
+.coffee-beans-workshops__number {
+  font-size: var(--theme-fe-font-size-small);
+  margin: 0 0 1.25rem;
+}
+
+.coffee-beans-workshops__title {
+  font-family: var(--theme-font-heading);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  line-height: var(--theme-line-height-heading);
+  margin: 0 0 0.75rem;
+}
+
+.coffee-beans-workshops__description {
+  line-height: 1.5;
+  margin: 0 0 1.25rem;
+  max-width: 26rem;
+}
+
+.coffee-beans-workshops__data {
+  font-size: var(--theme-fe-font-size-small);
+  font-weight: 600;
+  margin: 0;
+}
+
+.coffee-beans-workshops__media {
+  align-items: center;
+  display: flex;
+  padding: 2.25rem clamp(1.5rem, 4vw, 3.25rem) 2.25rem 2.25rem;
+}
+
+.coffee-beans-workshops__image {
+  display: block;
+  height: 15rem;
+  object-fit: cover;
+  width: 100%;
+}
+
+@media (max-width: 767.98px) {
+  .coffee-beans-workshops {
+    grid-template-columns: 1fr;
+    margin: 2rem 1rem;
+    width: calc(100% - 2rem);
+  }
+
+  .coffee-beans-workshops__content {
+    padding: 2.5rem 2rem;
+  }
+
+  .coffee-beans-workshops__media {
+    border-left: 0;
+    padding: 1.5rem 2rem 2rem;
+  }
+
+  .coffee-beans-workshops__image {
+    height: 14rem;
+  }
+}
+
 .content-section-1 {
   border: 1px solid var(--theme-color-primary);
 }
