@@ -2,7 +2,7 @@
  * Footer
  */
 footer {
-  background-color: #fff;
+  background-color: transparent;
   display: flex;
   color: var(--theme-color-body);
 }

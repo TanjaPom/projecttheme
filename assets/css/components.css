@@ -58,103 +58,163 @@
 
 /*** Content Section 1 ***/
 
-.coffee-beans-workshops {
-  border: 1px solid var(--theme-color-primary);
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  margin: clamp(2rem, 4vw, 3.5rem) auto;
-  min-height: 21rem;
-  overflow: hidden;
-  width: calc(100% - clamp(4rem, 10vw, 9.5rem));
-}
-
-.coffee-beans-workshops__content {
+.coffee-card-list,
+.wp-block-columns.coffee-card-list {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  padding: 3.5rem 2.5rem 3.25rem clamp(3.5rem, 6vw, 5.25rem);
+  gap: var(--layout-gap, 64px);
+  --wp--style--block-gap: var(--layout-gap, 64px);
 }
 
+.coffee-card,
+.coffee-beans-workshops {
+  align-items: center;
+  border: 1px solid #000;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  gap: 80px;
+  margin: 0;
+  padding: 80px;
+  width: 100%;
+}
+
+.coffee-card:nth-child(even),
+.coffee-beans-workshops:nth-child(even),
+.beans:nth-child(even) .coffee-beans-workshops {
+  flex-direction: row-reverse;
+}
+
+.coffee-card__content,
+.coffee-beans-workshops__content,
+.coffee-card__text {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 1 calc((100% - 80px) / 2);
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: 0;
+}
+
+.coffee-card__label,
 .coffee-beans-workshops__number {
   font-size: var(--theme-fe-font-size-small);
-  margin: 0 0 1.25rem;
+  font-weight: 400;
+  margin: 0 0 8px;
 }
 
+.coffee-card__title,
 .coffee-beans-workshops__title {
   font-family: var(--theme-font-heading);
   font-size: clamp(1.75rem, 3vw, 2.25rem);
   line-height: var(--theme-line-height-heading);
-  margin: 0 0 0.75rem;
+  margin: 0 0 8px;
 }
 
+.coffee-card__description,
 .coffee-beans-workshops__description {
+  font-family: var(--theme-font-body);
+  font-size: var(--theme-fe-font-size-small);
+  font-weight: 400;
   line-height: 1.5;
-  margin: 0 0 1.25rem;
-  max-width: 26rem;
+  margin: 0;
+  max-width: none;
 }
 
 .coffee-beans-workshops__data {
   font-size: var(--theme-fe-font-size-small);
   font-weight: 600;
-  margin: 0;
+  margin: 8px 0 0;
 }
 
+.coffee-card__media,
 .coffee-beans-workshops__media {
   align-items: center;
+  box-sizing: border-box;
   display: flex;
-  padding: 2.25rem clamp(1.5rem, 4vw, 3.25rem) 2.25rem 2.25rem;
+  flex: 0 1 calc((100% - 80px) / 2);
+  min-width: 0;
+  padding: 0;
 }
 
+.coffee-card__image,
 .coffee-beans-workshops__image {
+  aspect-ratio: 16 / 10;
   display: block;
-  height: 15rem;
+  height: auto;
   object-fit: cover;
   width: 100%;
 }
 
 @media (max-width: 767.98px) {
   .content-section-1 {
+    column-gap: 0;
+    row-gap: 0;
+    gap: 0;
     grid-template-columns: 1fr;
-    padding: 1.5rem;
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    height: auto;
+    min-height: 512px;
+    padding: 32px;
   }
 
   .content-section-1__content {
     padding: 2rem 0 0;
   }
 
-  .coffee-beans-workshops {
-    grid-template-columns: 1fr;
-    margin: 2rem 1rem;
-    width: calc(100% - 2rem);
+  .coffee-card-list,
+  .wp-block-columns.coffee-card-list {
+    gap: 32px;
+    --wp--style--block-gap: 32px;
   }
 
-  .coffee-beans-workshops__content {
-    padding: 2.5rem 2rem;
+  .coffee-card,
+  .coffee-beans-workshops,
+  .coffee-card:nth-child(even),
+  .coffee-beans-workshops:nth-child(even),
+  .beans:nth-child(even) .coffee-beans-workshops {
+    flex-direction: column;
+    gap: 32px;
+    padding: 24px;
   }
 
+  .coffee-card__content,
+  .coffee-beans-workshops__content,
+  .coffee-card__text,
+  .coffee-card__media,
   .coffee-beans-workshops__media {
-    border-left: 0;
-    padding: 1.5rem 2rem 2rem;
+    flex: 0 1 auto;
+    width: 100%;
   }
 
-  .coffee-beans-workshops__image {
-    height: 14rem;
+  .coffee-card__media,
+  .coffee-beans-workshops__media {
+    order: -1;
   }
 }
 
 .content-section-1 {
   align-items: stretch;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  min-height: 15.5rem;
-  padding: 1.5rem clamp(2rem, 5vw, 4.5rem);
+  grid-auto-flow: row;
+  grid-template-rows: repeat(1, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 0;
+  row-gap: 0;
+  gap: 0;
+  height: 512px;
+  min-height: 512px;
+  width: 100%;
+  padding: 32px 64px;
 }
 
 .content-section-1__content {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 1.25rem 1.5rem 1.25rem clamp(2.5rem, 5vw, 4.5rem);
+  min-width: 0;
+  padding: 0 0 0 32px;
 }
 
 .content-section-1__number {
@@ -180,13 +240,13 @@
 }
 
 .content-section-1__media {
-  min-height: 14rem;
+  min-height: 0;
+  min-width: 0;
 }
 
 .content-section-1__image {
   display: block;
   height: 100%;
-  min-height: 14rem;
   object-fit: cover;
   width: 100%;
 }
@@ -198,15 +258,6 @@
 
   .hero-1__logo {
     max-width: 15rem;
-  }
-
-  .content-section-1__content {
-    padding: 2rem;
-  }
-
-  .content-section-1__media {
-    border-left: 0;
-    border-top: 1px solid var(--theme-color-primary);
   }
 }
 

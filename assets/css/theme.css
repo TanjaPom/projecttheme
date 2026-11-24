@@ -13,3 +13,52 @@
 @import url("forms.css");
 @import url("components.css");
 @import url("pages.css");
+
+:root {
+  --layout-gap: 64px;
+  --wp--style--block-gap: var(--layout-gap);
+  --wp--style--block-gap--horizontal: var(--layout-gap);
+  --wp--style--block-gap--vertical: var(--layout-gap);
+}
+
+body {
+  background-color: #ffffff;
+  background-image: url("../images/244.jpg");
+  background-repeat: repeat;
+  background-size: 480px auto;
+}
+
+#main,
+.entry-content,
+.wp-block-post-content,
+.wp-block-group,
+.wp-block-group.is-layout-flow,
+.wp-block-group.is-layout-constrained,
+.is-layout-flow,
+.is-layout-constrained {
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-gap);
+  row-gap: var(--layout-gap);
+  --wp--style--block-gap: var(--layout-gap);
+  --blockGap: var(--layout-gap);
+  --wp-style--block-gap: var(--layout-gap);
+}
+
+#main > *,
+.entry-content > *,
+.wp-block-post-content > *,
+.wp-block-group > *,
+.is-layout-flow > *,
+.is-layout-constrained > * {
+  margin-block-start: 0;
+  margin-block-end: 0;
+  margin-inline-start: 0;
+  margin-inline-end: 0;
+}
+
+@media (max-width: 767.98px) {
+  :root {
+    --layout-gap: 32px;
+  }
+}
