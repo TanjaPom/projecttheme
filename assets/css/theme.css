@@ -57,6 +57,15 @@ body {
   margin-inline-end: 0;
 }
 
+#main > .hero,
+#main > .hero-1,
+.entry-content > .hero,
+.entry-content > .hero-1,
+.wp-block-post-content > .hero,
+.wp-block-post-content > .hero-1 {
+  margin-block-end: calc(-1 * var(--layout-gap));
+}
+
 @media (max-width: 767.98px) {
   :root {
     --layout-gap: 32px;

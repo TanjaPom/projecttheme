@@ -32,10 +32,12 @@
   width: 100%;
 }
 
-.hero-1__title {
+h1.hero-1__title {
   color: #fff;
   font-family: var(--theme-font-heading);
-  line-height: 0.85;
+  font-size: var(--theme-fe-font-size-heading-small);
+  font-weight: 400;
+  line-height: var(--theme-line-height-heading);
   margin: 0;
 }
 

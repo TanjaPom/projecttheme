@@ -3,7 +3,6 @@
  */
 footer {
   background-color: transparent;
-  display: flex;
   color: var(--theme-color-body);
 }
 

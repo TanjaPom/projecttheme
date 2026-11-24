@@ -16,7 +16,7 @@ header {
 
 body:has(.hero-1) .site-header {
   background-color: transparent;
-  color: #fff;
+  color: var(--theme-color-body);
   left: 0;
   position: absolute;
   top: 0;

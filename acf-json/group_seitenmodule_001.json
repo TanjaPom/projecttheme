@@ -321,26 +321,6 @@
                             "append": ""
                         },
                         {
-                            "key": "field_hero_1_subtitle",
-                            "label": "Untertitel",
-                            "name": "subtitle",
-                            "aria-label": "",
-                            "type": "text",
-                            "instructions": "",
-                            "required": false,
-                            "conditional_logic": false,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "",
-                            "maxlength": "",
-                            "placeholder": "",
-                            "prepend": "",
-                            "append": ""
-                        },
-                        {
                             "key": "field_hero_1_logo",
                             "label": "Logo",
                             "name": "logo",
@@ -1911,5 +1891,5 @@
             "json"
         ]
     },
-    "modified": 1795509349
+    "modified": 1795512764
 }

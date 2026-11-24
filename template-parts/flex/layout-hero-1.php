@@ -1,6 +1,5 @@
 <?php
 $title            = get_sub_field('title');
-$subtitle         = get_sub_field('subtitle');
 $logo             = get_sub_field('logo');
 $background_image = get_sub_field('background_image');
 $background_url   = $background_image ? wp_get_attachment_image_url($background_image, 'full') : '';
@@ -21,8 +20,5 @@ $background_url   = $background_image ? wp_get_attachment_image_url($background_
       </h1>
     <?php endif; ?>
 
-    <?php if ($subtitle): ?>
-      <p class="hero-1__subtitle"><?php echo esc_html($subtitle); ?></p>
-    <?php endif; ?>
   </div>
 </section>
