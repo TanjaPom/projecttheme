@@ -69,6 +69,9 @@ while (have_rows('page_modules')) : the_row();
     case 'galerie':
       get_template_part('template-parts/flex/layout', 'galerie'); break;
 
+    case 'gallery':
+      get_template_part('template-parts/flex/layout', 'gallery'); break;
+
     case 'tabs':
       get_template_part('template-parts/flex/layout', 'tabs'); break;
 

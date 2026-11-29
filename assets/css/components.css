@@ -348,3 +348,139 @@ h1.hero-1__title {
 .projecttheme-image-slider .carousel-item img {
   object-fit: cover;
 }
+
+/*** Gallery ***/
+
+.gallery__grid {
+  display: grid;
+  gap: clamp(1rem, 1.67vw, 1.5rem);
+  grid-auto-rows: clamp(6rem, 10vw, 9rem);
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+
+.gallery__item {
+  grid-column-start: var(--gallery-column-start, auto);
+  grid-row-start: var(--gallery-row-start, auto);
+  min-width: 0;
+  overflow: hidden;
+}
+
+.gallery__item--4x3 {
+  grid-column-end: span 4;
+  grid-row-end: span 3;
+}
+
+.gallery__item--3x3 {
+  grid-column-end: span 3;
+  grid-row-end: span 3;
+}
+
+.gallery__item--2x3 {
+  grid-column-end: span 2;
+  grid-row-end: span 3;
+}
+
+.gallery__item--3x2 {
+  grid-column-end: span 3;
+  grid-row-end: span 2;
+}
+
+.gallery__item--4x5 {
+  grid-column-end: span 4;
+  grid-row-end: span 5;
+}
+
+.gallery__item--2x2 {
+  grid-column-end: span 2;
+  grid-row-end: span 2;
+}
+
+.gallery__item--2x1 {
+  grid-column-end: span 2;
+  grid-row-end: span 1;
+}
+
+.gallery__image {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.gallery__item--text {
+  align-items: center;
+  display: flex;
+  font-family: var(--theme-font-body);
+  font-size: clamp(0.875rem, 1vw, 1rem);
+  line-height: 1.5;
+  padding: 1rem 0;
+}
+
+.gallery__text {
+  width: 100%;
+}
+
+.gallery__text > :last-child {
+  margin-bottom: 0;
+}
+
+.gallery__text h2,
+.gallery__text h3 {
+  font-family: var(--theme-font-heading);
+  font-size: 1.125em;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+}
+
+@media (max-width: 991.98px) {
+  .gallery__grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .gallery__item {
+    grid-column-start: auto;
+    grid-row-start: auto;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .gallery__grid {
+    gap: 1rem;
+    grid-auto-rows: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery__item {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .gallery__item--image.gallery__item--4x3 {
+    aspect-ratio: 4 / 3;
+  }
+
+  .gallery__item--image.gallery__item--3x3 {
+    aspect-ratio: 1;
+  }
+
+  .gallery__item--image.gallery__item--2x3 {
+    aspect-ratio: 2 / 3;
+  }
+
+  .gallery__item--image.gallery__item--3x2 {
+    aspect-ratio: 3 / 2;
+  }
+
+  .gallery__item--image.gallery__item--4x5 {
+    aspect-ratio: 4 / 5;
+  }
+
+  .gallery__item--image.gallery__item--2x2 {
+    aspect-ratio: 1;
+  }
+
+  .gallery__item--image.gallery__item--2x1 {
+    aspect-ratio: 2 / 1;
+  }
+}
