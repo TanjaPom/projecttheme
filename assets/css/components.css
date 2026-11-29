@@ -19,6 +19,16 @@
   position: relative;
 }
 
+.hero_1 {
+  padding-top: 0 !important;
+}
+
+.hero_1 > .container-lg {
+  max-width: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
 .hero-1__overlay {
   background: linear-gradient(180deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.15) 48%, rgba(0, 0, 0, 0.65) 100%);
   inset: 0;
@@ -26,7 +36,7 @@
 }
 
 .hero-1__content {
-  padding: 25.75rem 1.5rem 4rem;
+  padding: 25.75rem 0 4rem;
   position: relative;
   text-align: center;
   width: 100%;
@@ -79,6 +89,32 @@ h1.hero-1__title {
   margin: 0;
   padding: 80px;
   width: 100%;
+}
+
+.coffee-beans-workshops {
+  gap: 0;
+  padding: 0;
+}
+
+.coffee-beans-workshops__wrapper {
+  box-sizing: border-box;
+  padding: 32px 0;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .beans {
+    padding-bottom: 0;
+    padding-top: 0;
+  }
+
+  .thebeans + .beans .coffee-beans-workshops__wrapper {
+    padding-top: 0;
+  }
+
+  .beans:has(+ .beans) .coffee-beans-workshops__wrapper {
+    padding-bottom: 0;
+  }
 }
 
 .coffee-card:nth-child(even),
@@ -140,6 +176,12 @@ h1.hero-1__title {
   padding: 0;
 }
 
+.coffee-beans-workshops__content,
+.coffee-beans-workshops__media {
+  flex: 0 1 50%;
+  padding: 48px;
+}
+
 .coffee-card__image,
 .coffee-beans-workshops__image {
   aspect-ratio: 16 / 10;
@@ -193,6 +235,15 @@ h1.hero-1__title {
   .coffee-card__media,
   .coffee-beans-workshops__media {
     order: -1;
+  }
+
+  .coffee-beans-workshops__content,
+  .coffee-beans-workshops__media {
+    padding: 0;
+  }
+
+  .coffee-beans-workshops__wrapper {
+    padding: 0;
   }
 }
 

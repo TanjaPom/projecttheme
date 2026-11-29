@@ -57,6 +57,10 @@ body {
   margin-inline-end: 0;
 }
 
+:is(#main, .entry-content, .wp-block-post-content, .wp-block-group, .is-layout-flow, .is-layout-constrained) > .beans + .beans {
+  margin-block-start: calc(-1 * var(--layout-gap));
+}
+
 #main > .hero,
 #main > .hero-1,
 .entry-content > .hero,

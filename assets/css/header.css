@@ -1,17 +1,20 @@
 /*
  * Header
  */
-header {
+
+ 
+.site-header {
   background-color: transparent;
+  box-sizing: border-box;
   display: flex;
   justify-content: space-between;
   align-items: center;
   position: fixed;
   width: 100%;
   z-index: 1000;
-  top: 0;
+  top: 32px;
   left: 0;
-  padding: 1rem;
+  padding: 16px;
 }
 
 body:has(.hero-1) .site-header {
@@ -42,10 +45,18 @@ body:has(.hero-1) #site-navigation .main-menu .btn-cta > a {
 }
 
 
-@media (min-width: 767px) {
-  header {
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .site-header {
     position: relative;
-  padding: 2rem 3rem;
+    padding: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-header {
+    position: relative;
+    padding: 32px;
+    height: 104px;
   }
 }
 
@@ -55,12 +66,12 @@ body:has(.hero-1) #site-navigation .main-menu .btn-cta > a {
 
 .site-logo {
   display: block;
-  width: min(100%, 180px);
+  width: min(100%, 80px);
   height: auto;
 }
 
-@media (min-width: 767px) {
+@media (min-width: 768px) {
   .site-logo {
-    width: min(100%, 283px);
+    width: min(100%, 107px);
   }
 }
