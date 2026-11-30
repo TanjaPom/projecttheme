@@ -1,7 +1,6 @@
 <?php
 $title = get_sub_field('title');
 $description = get_sub_field('description');
-$form_shortcode = trim((string) get_sub_field('form_shortcode'));
 ?>
 <div class="contact__panel">
   <div class="contact__content">
@@ -13,10 +12,30 @@ $form_shortcode = trim((string) get_sub_field('form_shortcode'));
       <p class="contact__description"><?php echo esc_html($description); ?></p>
     <?php endif; ?>
 
-    <?php if ($form_shortcode): ?>
-      <div class="contact__form">
-        <?php echo do_shortcode($form_shortcode); ?>
-      </div>
-    <?php endif; ?>
+    <div class="contact__form">
+      <form class="contact__form-preview" aria-label="Contact form preview">
+        <label>
+          Full Name
+          <input type="text" placeholder="e.g. Mads Hansen">
+        </label>
+
+        <label>
+          Email Address
+          <input type="email" placeholder="mads@example.com">
+        </label>
+
+        <label>
+          Course Selection
+          <input type="text" placeholder="Course Name">
+        </label>
+
+        <label>
+          Preferred Date
+          <input type="text" placeholder="DD.MM.YYYY">
+        </label>
+
+        <button type="button">Submit Workshop Request</button>
+      </form>
+    </div>
   </div>
 </div>

@@ -489,6 +489,10 @@ h1.hero-1__title {
 
 .contact__panel {
   background-color: var(--theme-color-tertiary-dark);
+  background-image: url("../images/244.jpg");
+  background-blend-mode: multiply;
+  background-repeat: repeat;
+  background-size: 30rem auto;
   color: #fff;
   padding: 4rem clamp(1.5rem, 12.5%, 10rem);
 }
@@ -501,7 +505,7 @@ h1.hero-1__title {
 .contact__title {
   color: #fff;
   font-family: var(--theme-font-heading);
-  font-size: clamp(2rem, 3vw, 2.5rem);
+  font-size: clamp(2rem, 3vw, 3rem);
   font-weight: 400;
   line-height: 1;
   margin: 0 0 0.75rem;
@@ -511,6 +515,7 @@ h1.hero-1__title {
   color: #fff;
   font-family: var(--theme-font-body);
   font-size: 1rem;
+  font-weight: 600;
   line-height: 1.4;
   margin: 0;
 }
@@ -523,35 +528,6 @@ h1.hero-1__title {
   display: grid;
   gap: 2.25rem clamp(2rem, 7vw, 6rem);
   grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.contact__form .wpforms-container {
-  margin: 0;
-}
-
-.contact__form .wpforms-field-container {
-  display: grid;
-  gap: 2.25rem clamp(2rem, 7vw, 6rem);
-  grid-column: 1 / -1;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.contact__form .wpforms-field {
-  margin: 0;
-  padding: 0;
-}
-
-.contact__form form > p {
-  margin: 0;
-}
-
-.contact__form .wpforms-field-label {
-  color: #fff;
-  display: block;
-  font-family: var(--theme-font-body);
-  font-size: 1rem;
-  font-weight: 600;
-  margin: 0 0 0.75rem;
 }
 
 .contact__form label {
@@ -576,7 +552,7 @@ h1.hero-1__title {
   width: 100%;
 }
 
-.contact__form :is(input[type="submit"], button[type="submit"]) {
+.contact__form-preview button {
   background-color: #fff;
   border: 0;
   border-radius: 0.9rem;
@@ -585,25 +561,15 @@ h1.hero-1__title {
   font-family: var(--theme-font-body);
   font-size: 0.875rem;
   font-weight: 600;
+  grid-column: 1;
   min-height: 3.25rem;
   text-transform: uppercase;
+  transition: background-color 160ms ease;
   width: 100%;
 }
 
-.contact__form form > p:has(input[type="submit"]),
-.contact__form form > p:has(button[type="submit"]) {
-  grid-column: 1;
-}
-
-.contact__form .wpforms-submit-container {
-  grid-column: 1;
-  margin: 0;
-  padding: 0;
-}
-
-.contact__form .wpcf7-response-output {
-  color: #fff;
-  grid-column: 1 / -1;
+.contact__form-preview button:hover {
+  background-color: var(--theme-color-secondary-hover);
 }
 
 @media (max-width: 767.98px) {
@@ -612,11 +578,6 @@ h1.hero-1__title {
   }
 
   .contact__form form {
-    gap: 1.5rem;
-    grid-template-columns: 1fr;
-  }
-
-  .contact__form .wpforms-field-container {
     gap: 1.5rem;
     grid-template-columns: 1fr;
   }
