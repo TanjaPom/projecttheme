@@ -12,8 +12,10 @@
   background-image: var(--hero-1-background-image);
   background-position: center;
   background-size: cover;
+  align-items: center;
   color: #fff;
-  display: block;
+  display: flex;
+  justify-content: center;
   min-height: min(100vh, 56.25rem);
   overflow: hidden;
   position: relative;
@@ -36,7 +38,8 @@
 }
 
 .hero-1__content {
-  padding: 25.75rem 0 4rem;
+  box-sizing: border-box;
+  padding: 0 1.5rem;
   position: relative;
   text-align: center;
   width: 100%;
@@ -45,7 +48,7 @@
 h1.hero-1__title {
   color: #fff;
   font-family: var(--theme-font-heading);
-  font-size: var(--theme-fe-font-size-heading-small);
+  font-size: var(--theme-fe-font-size-heading-big);
   font-weight: 400;
   line-height: var(--theme-line-height-heading);
   margin: 0;
@@ -305,8 +308,8 @@ h1.hero-1__title {
 }
 
 @media (max-width: 767.98px) {
-  .hero-1__content {
-    padding-top: 16rem;
+  h1.hero-1__title {
+    font-size: var(--theme-fe-font-size-heading-small);
   }
 
   .hero-1__logo {
@@ -751,18 +754,20 @@ body:has(.menu_headline) .site-footer .footer-newsletter button {
 .menu-items__price-heading {
   color: #fff;
   font-family: var(--theme-font-body);
-  font-size: 0.875rem;
-  font-weight: 600;
-  line-height: 1.4;
   margin: 0;
 }
 
 .menu-items__category-title {
+  font-size: var(--theme-fe-font-size-heading);
+  font-weight: 600;
+  line-height: var(--theme-line-height-subheading);
   text-transform: uppercase;
 }
 
 .menu-items__price-heading {
+  font-size: var(--theme-fe-font-size-small);
   font-weight: 400;
+  line-height: 1.4;
 }
 
 .menu-items__list {
@@ -775,7 +780,7 @@ body:has(.menu_headline) .site-footer .footer-newsletter button {
 
 .menu-items__row {
   font-family: var(--theme-font-body);
-  font-size: 0.75rem;
+  font-size: var(--theme-fe-font-size-base);
   line-height: 1.6;
 }
 
