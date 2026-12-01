@@ -75,6 +75,12 @@ while (have_rows('page_modules')) : the_row();
     case 'contact':
       get_template_part('template-parts/flex/layout', 'contact'); break;
 
+    case 'menu_headline':
+      get_template_part('template-parts/flex/layout', 'menu-headline'); break;
+
+    case 'menu_items':
+      get_template_part('template-parts/flex/layout', 'menu-items'); break;
+
     case 'section_opener':
       get_template_part('template-parts/flex/layout', 'section-opener'); break;
 

@@ -588,30 +588,31 @@ h1.hero-1__title {
 .section-opener__inner {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas: "content media";
   min-height: 32rem;
+}
+
+.section-opener__inner--image-left {
+  grid-template-areas: "media content";
 }
 
 .section-opener__content {
   align-self: center;
   display: flex;
   flex-direction: column;
+  grid-area: content;
   padding: 2rem clamp(2rem, 6vw, 5rem) 2rem clamp(2rem, 12.5vw, 11rem);
 }
 
 .section-opener__inner--image-left .section-opener__content {
-  grid-column: 2;
   padding-left: clamp(2rem, 6vw, 5rem);
   padding-right: clamp(2rem, 12.5vw, 11rem);
 }
 
 .section-opener__media {
-  grid-column: 2;
+  grid-area: media;
   min-width: 0;
   overflow: hidden;
-}
-
-.section-opener__inner--image-left .section-opener__media {
-  grid-column: 1;
 }
 
 .section-opener__image {
@@ -654,6 +655,138 @@ h1.hero-1__title {
   text-decoration: underline;
 }
 
+/*** Menu ***/
+
+body:has(.menu_headline) {
+  background-color: var(--theme-background-brand-dark);
+  background-image: url("../images/244.jpg");
+  background-blend-mode: multiply;
+  color: #fff;
+}
+
+body:has(.menu_headline) .site-header {
+  color: #fff;
+  position: relative;
+  top: 0;
+}
+
+body:has(.menu_headline) .site-header .site-logo,
+body:has(.menu_headline) .site-footer .footer-brand img,
+body:has(.menu_headline) .site-footer .footer-socials img {
+  filter: brightness(0) invert(1);
+}
+
+body:has(.menu_headline) .site-footer,
+body:has(.menu_headline) .site-footer .footer-column h2,
+body:has(.menu_headline) .site-footer .footer-column p,
+body:has(.menu_headline) .site-footer .footer-column address,
+body:has(.menu_headline) .site-footer .footer-pages a {
+  color: #fff;
+}
+
+body:has(.menu_headline) .site-footer .footer-newsletter button {
+  background-color: #fff;
+  color: var(--theme-background-brand-dark);
+}
+
+.menu_headline,
+.menu_items {
+  background-color: var(--theme-background-brand-dark);
+  background-image: url("../images/244.jpg");
+  background-blend-mode: multiply;
+  background-repeat: repeat;
+  background-size: 30rem auto;
+  color: #fff;
+  padding-block: 0 !important;
+}
+
+.menu_headline > .container-lg,
+.menu_items > .container-lg {
+  max-width: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.menu-headline__inner {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-height: 110px;
+  padding: 0.5rem 1.5rem;
+  text-align: center;
+}
+
+.menu-headline__title {
+  color: #fff;
+  font-family: var(--theme-font-heading);
+  font-size: clamp(2.5rem, 8vw, 7.25rem);
+  font-weight: 400;
+  line-height: 0.9;
+  margin: 0;
+}
+
+.menu-items__inner {
+  margin: 0 auto;
+  max-width: 32rem;
+  padding: 5rem 1.5rem 4.5rem;
+}
+
+.menu-items__category + .menu-items__category {
+  margin-top: 1.75rem;
+}
+
+.menu-items__category-heading,
+.menu-items__row {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.menu-items__category-heading {
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+}
+
+.menu-items__category-title,
+.menu-items__price-heading {
+  color: #fff;
+  font-family: var(--theme-font-body);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.menu-items__category-title {
+  text-transform: uppercase;
+}
+
+.menu-items__price-heading {
+  font-weight: 400;
+}
+
+.menu-items__list {
+  display: grid;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-items__row {
+  font-family: var(--theme-font-body);
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+.menu-items__price {
+  white-space: nowrap;
+}
+
+:is(#main, .entry-content, .wp-block-post-content, .wp-block-group, .is-layout-flow, .is-layout-constrained) > .menu_headline + .menu_items {
+  margin-block-start: calc(-1 * var(--layout-gap));
+}
+
 @media (max-width: 991.98px) {
   .section-opener__content {
     padding-left: clamp(2rem, 7vw, 5rem);
@@ -669,16 +802,10 @@ h1.hero-1__title {
 @media (max-width: 767.98px) {
   .section-opener__inner {
     grid-template-columns: 1fr;
+    grid-template-areas:
+      "content"
+      "media";
     min-height: 0;
-  }
-
-  .section-opener__content,
-  .section-opener__media {
-    grid-column: 1;
-  }
-
-  .section-opener__inner--image-left .section-opener__content {
-    grid-column: 1;
   }
 
   .section-opener__media {
