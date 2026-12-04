@@ -45,12 +45,7 @@
   width: 100%;
 }
 
-h1.hero-1__title {
-  color: #fff;
-  font-family: var(--theme-font-heading);
-  font-size: var(--theme-fe-font-size-heading-big);
-  font-weight: 400;
-  line-height: var(--theme-line-height-heading);
+.hero-1__title {
   margin: 0;
 }
 
@@ -308,10 +303,6 @@ h1.hero-1__title {
 }
 
 @media (max-width: 767.98px) {
-  h1.hero-1__title {
-    font-size: var(--theme-fe-font-size-heading-small);
-  }
-
   .hero-1__logo {
     max-width: 15rem;
   }
@@ -720,11 +711,6 @@ body:has(.menu_headline) .site-footer .footer-newsletter button {
 }
 
 .menu-headline__title {
-  color: #fff;
-  font-family: var(--theme-font-heading);
-  font-size: clamp(2.5rem, 8vw, 7.25rem);
-  font-weight: 400;
-  line-height: 0.9;
   margin: 0;
 }
 

@@ -2,7 +2,7 @@
 /** Template: Default Page */
 get_header(); ?>
 
-<main id="main" class="site-main">
+<main id="main" class="site-main<?php echo is_page('work') ? ' site-main--work' : ''; ?>">
   <?php
   if (have_posts()) : while (have_posts()) : the_post();
 

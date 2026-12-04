@@ -3,3 +3,40 @@
  *
  * Add page-specific theme styles here.
  */
+
+@media (max-width: 767.98px) {
+  .site-main--work h1.hero-1__title {
+    max-width: 9ch;
+    margin-inline: auto;
+  }
+
+  .site-main--work .gallery__grid {
+    gap: 3.5rem 0;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+
+  .site-main--work .gallery__item {
+    grid-column: 1 / -1;
+  }
+
+  .site-main--work .gallery__item--image {
+    grid-column: span 6;
+  }
+
+  .site-main--work .gallery__item--image:nth-child(2),
+  .site-main--work .gallery__item--image:nth-child(5) {
+    grid-column: 3 / span 6;
+  }
+
+  .site-main--work .gallery__item--image:nth-child(6) {
+    grid-column: 1 / -1;
+  }
+
+  .site-main--work .gallery__item--text {
+    padding: 0;
+  }
+
+  body:has(.site-main--work) .site-footer .footer-brand img {
+    filter: none;
+  }
+}

@@ -58,7 +58,7 @@ h1 /*title hero*/ {
 } 
 @media /*title hero big*/ (min-width: 769px) {
   h1 {
-    font-size: var(--theme-font-size-heading-big);
+    font-size: var(--theme-fe-font-size-heading-big);
   }
 }
 
