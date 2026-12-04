@@ -158,10 +158,18 @@
   max-width: none;
 }
 
-.coffee-beans-workshops__data {
+.coffee-beans-workshops__data-list {
   font-size: var(--theme-fe-font-size-small);
-  font-weight: 600;
   margin: 8px 0 0;
+}
+
+.coffee-beans-workshops__data-row {
+  line-height: 1.5;
+  margin: 0;
+}
+
+.coffee-beans-workshops__data-row strong {
+  font-weight: 700;
 }
 
 .coffee-card__media,
@@ -189,22 +197,12 @@
   width: 100%;
 }
 
+.coffee-beans-workshops__media picture {
+  display: block;
+  width: 100%;
+}
+
 @media (max-width: 767.98px) {
-  .content-section-1 {
-    column-gap: 0;
-    row-gap: 0;
-    gap: 0;
-    grid-template-columns: 1fr;
-    grid-template-rows: repeat(2, minmax(0, 1fr));
-    height: auto;
-    min-height: 512px;
-    padding: 32px;
-  }
-
-  .content-section-1__content {
-    padding: 2rem 0 0;
-  }
-
   .coffee-card-list,
   .wp-block-columns.coffee-card-list {
     gap: 32px;
@@ -221,6 +219,13 @@
     padding: 24px;
   }
 
+  .coffee-beans-workshops,
+  .coffee-beans-workshops:nth-child(even),
+  .beans:nth-child(even) .coffee-beans-workshops {
+    gap: 96px;
+    padding: 32px;
+  }
+
   .coffee-card__content,
   .coffee-beans-workshops__content,
   .coffee-card__text,
@@ -230,18 +235,17 @@
     width: 100%;
   }
 
-  .coffee-card__media,
-  .coffee-beans-workshops__media {
-    order: -1;
-  }
-
   .coffee-beans-workshops__content,
   .coffee-beans-workshops__media {
     padding: 0;
   }
 
+  .coffee-beans-workshops__content {
+    padding-top: 80px;
+  }
+
   .coffee-beans-workshops__wrapper {
-    padding: 0;
+    padding: 0 32px;
   }
 }
 
@@ -303,8 +307,49 @@
 }
 
 @media (max-width: 767.98px) {
+  .content-section-1 {
+    box-sizing: border-box;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    height: auto;
+    min-height: 0;
+    padding: 1.5rem;
+  }
+
+  .content-section-1__media {
+    aspect-ratio: 16 / 9;
+  }
+
+  .content-section-1__content {
+    padding: 1.5rem 0 0;
+  }
+
+  .coffee-card__image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .coffee-beans-workshops__image {
+    aspect-ratio: 3 / 4;
+  }
+
   .hero-1__logo {
     max-width: 15rem;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .section-opener__link {
+    min-height: 44px;
+  }
+
+  .section-opener__link {
+    align-items: center;
+  }
+
+  img,
+  video {
+    height: auto;
+    max-width: 100%;
   }
 }
 
@@ -792,18 +837,29 @@ body:has(.menu_headline) .site-footer .footer-newsletter button {
 
 @media (max-width: 767.98px) {
   .section-opener__inner {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
       "content"
       "media";
     min-height: 0;
   }
 
+  .section-opener__content {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 2.5rem 1.5rem;
+  }
+
   .section-opener__media {
     aspect-ratio: 4 / 3;
   }
 
-  .section-opener__content {
-    padding: 4rem 1.5rem;
+  .menu-items__inner {
+    padding: 2.5rem 1rem 2rem;
+  }
+
+  .menu-items__category-heading,
+  .menu-items__row {
+    gap: 0.75rem;
   }
 }

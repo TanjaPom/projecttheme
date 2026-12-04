@@ -75,3 +75,11 @@ body:has(.hero-1) #site-navigation .main-menu .btn-cta > a {
     width: min(100%, 107px);
   }
 }
+
+@media (max-width: 767.98px) {
+  .site-branding > a {
+    align-items: center;
+    display: inline-flex;
+    min-height: 44px;
+  }
+}
