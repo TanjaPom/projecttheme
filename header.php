@@ -7,6 +7,23 @@
     <?php wp_head(); ?>
 </head>
 
+<!-- Google Analytics 4 -->
+<script type="text/plain"
+ data-cookieconsent="statistics"
+ src="https://www.googletagmanager.com/gtag/js?id=G-P6QR4GWQK9">
+</script>
+
+<script type="text/plain"
+ data-cookieconsent="statistics">
+ window.dataLayer = window.dataLayer || [];
+ function gtag() {
+ dataLayer.push(arguments);
+ }
+ gtag('js', new Date());
+ gtag('config', 'G-P6QR4GWQK9');
+</script>
+G-P6QR4GWQK9
+
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 <div id="page" class="site">
