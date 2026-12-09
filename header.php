@@ -22,7 +22,6 @@
  gtag('js', new Date());
  gtag('config', 'G-P6QR4GWQK9');
 </script>
-G-P6QR4GWQK9
 
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
