@@ -24,6 +24,8 @@
  gtag('config', 'G-P6QR4GWQK9');
 </script>
 
+<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="da2e503a-ceb3-44ff-941c-c70ee14167dc" data-blockingmode="auto" type="text/javascript"></script>
+
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 <div id="page" class="site">
