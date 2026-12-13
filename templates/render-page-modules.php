@@ -105,6 +105,12 @@ while (have_rows('page_modules')) : the_row();
     case 'beans':
       get_template_part('template-parts/flex/layout', 'coffee-beans-workshops'); break;
 
+    case 'quote_1':
+      get_template_part('template-parts/flex/layout', 'quote-1'); break;
+
+    case 'quote_home':
+      get_template_part('template-parts/flex/layout', 'quote-home'); break;
+
       }
 
   if (function_exists('section_close')) {
