@@ -12,6 +12,18 @@ function _custom_theme_register_menu() {
 }
 add_action( 'init', '_custom_theme_register_menu' );
 
+function projecttheme_add_workshop_cta_menu_item($items, $args) {
+    if (($args->theme_location ?? '') !== 'menu-main' || strpos($items, 'btn-cta') !== false) {
+        return $items;
+    }
+
+    $url = home_url('/workshops/#workshop-booking');
+    $label = esc_html__('Book your workshop', 'textdomaintomodify');
+
+    return $items . '<li class="menu-item btn-cta menu-item-workshop-booking"><a href="' . esc_url($url) . '">' . $label . '</a></li>';
+}
+add_filter('wp_nav_menu_items', 'projecttheme_add_workshop_cta_menu_item', 10, 2);
+
 function custom_setup() {
     // Images
     add_theme_support( 'post-thumbnails' );
