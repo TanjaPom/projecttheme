@@ -17,7 +17,7 @@ function projecttheme_add_workshop_cta_menu_item($items, $args) {
         return $items;
     }
 
-    $url = home_url('/workshops/#workshop-booking');
+    $url = 'https://fortytwo.fhj.design/styleguide/#workshop-booking';
     $label = esc_html__('Book your workshop', 'textdomaintomodify');
 
     return $items . '<li class="menu-item btn-cta menu-item-workshop-booking"><a href="' . esc_url($url) . '">' . $label . '</a></li>';

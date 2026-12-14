@@ -13,6 +13,7 @@
   .site-main--work .gallery__grid {
     gap: 3.5rem 0;
     grid-template-columns: repeat(8, minmax(0, 1fr));
+    padding-inline: 32px;
   }
 
   .site-main--work .gallery__item {

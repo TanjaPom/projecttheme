@@ -94,7 +94,7 @@ footer .footer-pages {
 @media (max-width: 767.98px) {
   footer .footer-content {
     gap: 1.5rem;
-    padding: 2rem 1rem;
+    padding: 2rem 32px;
   }
 
   footer .footer-brand > a {
