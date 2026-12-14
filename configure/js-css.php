@@ -11,25 +11,46 @@ function projecttheme_enqueue_assets() {
 	$bootstrap_js  = $theme_path . '/assets/js/bootstrap.bundle.min.js';
 	$theme_css     = $theme_path . '/assets/css/theme.css';
 	$theme_js      = $theme_path . '/assets/js/main.js';
-	$theme_styles  = glob( $theme_path . '/assets/css/*.css' );
-	$theme_version = $theme_css && file_exists( $theme_css ) ? filemtime( $theme_css ) : null;
-
-	if ( $theme_styles ) {
-		$theme_version = max( array_map( 'filemtime', $theme_styles ) );
-	}
 
 	wp_enqueue_style(
 		'projecttheme-bootstrap-style',
 		$theme_uri . '/assets/css/bootstrap.min.css',
 		array(),
-		file_exists( $bootstrap_css ) ? filemtime( $bootstrap_css ) : null
+		file_exists( $bootstrap_css ) ? md5_file( $bootstrap_css ) : null
 	);
+
+	$theme_styles = array(
+		'constants',
+		'base',
+		'typography',
+		'header',
+		'menu',
+		'footer',
+		'forms',
+		'components',
+		'pages',
+	);
+	$style_dependencies = array( 'projecttheme-bootstrap-style' );
+
+	foreach ( $theme_styles as $style ) {
+		$style_path = $theme_path . '/assets/css/' . $style . '.css';
+		$style_handle = 'projecttheme-' . $style . '-style';
+
+		wp_enqueue_style(
+			$style_handle,
+			$theme_uri . '/assets/css/' . $style . '.css',
+			$style_dependencies,
+			file_exists( $style_path ) ? md5_file( $style_path ) : null
+		);
+
+		$style_dependencies = array( $style_handle );
+	}
 
 	wp_enqueue_style(
 		'projecttheme-theme',
 		$theme_uri . '/assets/css/theme.css',
-		array( 'projecttheme-bootstrap-style' ),
-		$theme_version
+		$style_dependencies,
+		file_exists( $theme_css ) ? md5_file( $theme_css ) : null
 	);
 
 	wp_enqueue_script(

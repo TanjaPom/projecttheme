@@ -7,7 +7,7 @@ Speichern und Neuladen direkt verwendet.
 
 ## Dateien bearbeiten
 
-- `assets/css/theme.css` ist der zentrale Einstiegspunkt für die eigenen Styles.
+- `assets/css/theme.css` enthält theme-weite Styles.
 - Die bearbeitbaren CSS-Bereiche liegen getrennt in `assets/css/`: `constants.css`,
   `base.css`, `typography.css`, `header.css`, `menu.css`, `footer.css`,
   `forms.css`, `components.css` und `pages.css`.
@@ -15,8 +15,9 @@ Speichern und Neuladen direkt verwendet.
   Theme-Variablen angepasste Bootstrap-5-Datei.
 - `assets/js/main.js` ist der zentrale JavaScript-Einstiegspunkt und importiert
   weitere eigene Module wie `menu.js`.
-- `configure/js-css.php` bindet die Dateien in der richtigen Reihenfolge ein und
-  verwendet die Änderungszeit als Version.
+- `configure/js-css.php` bindet die CSS-Dateien in der richtigen Reihenfolge ein
+  und verwendet den Dateiinhalt als Version, damit Änderungen nach dem Kopieren
+  des Themes nicht aus dem Browser-Cache übernommen werden.
 - PHP-Templates, `templates/`, `acf-json/` und die Dateien in `configure/` bleiben
   die Arbeitsbereiche für Markup, ACF und WordPress-Funktionen.
 
