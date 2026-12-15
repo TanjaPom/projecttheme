@@ -1048,6 +1048,32 @@ body:has(.menu_headline) .site-footer .footer-newsletter button {
   }
 }
 
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .coffee-beans-workshops__wrapper {
+    padding-inline: 32px;
+  }
+
+  .coffee-beans-workshops__content,
+  .coffee-beans-workshops__media {
+    padding-inline: 32px;
+  }
+
+  .hero-1__content,
+  .menu-headline__inner {
+    padding-inline: 32px;
+  }
+
+  .section-opener__inner {
+    grid-template-columns: calc(50% + 32px) minmax(0, 1fr);
+    padding-inline: 32px;
+  }
+
+  .section-opener__content,
+  .section-opener__inner--image-left .section-opener__content {
+    padding-inline: 32px;
+  }
+}
+
 @media (max-width: 767.98px) {
   .section-opener__inner {
     grid-template-columns: minmax(0, 1fr);
