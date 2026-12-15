@@ -46,11 +46,15 @@ $variant_class  = $layout_variant === 'image_left'
               </p>
             <?php endif; ?>
           <?php endforeach; ?>
-          <?php foreach ([$info_1, $info_2] as $info): ?>
-            <?php if ($info): ?>
-              <p class="coffee-beans-workshops__data-row"><?php echo esc_html($info); ?></p>
-            <?php endif; ?>
-          <?php endforeach; ?>
+          <?php if ($info_1 || $info_2): ?>
+            <div class="coffee-beans-workshops__info-row">
+              <?php foreach ([$info_1, $info_2] as $info): ?>
+                <?php if ($info): ?>
+                  <p class="coffee-beans-workshops__data-row"><strong><?php echo esc_html($info); ?></strong></p>
+                <?php endif; ?>
+              <?php endforeach; ?>
+            </div>
+          <?php endif; ?>
         </div>
       <?php endif; ?>
     </div>

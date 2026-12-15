@@ -140,12 +140,20 @@
   margin: 0 0 8px;
 }
 
+.coffee-beans-workshops__number {
+  font-size: var(--theme-fe-font-size-base);
+}
+
 .coffee-card__title,
 .coffee-beans-workshops__title {
   font-family: var(--theme-font-heading);
   font-size: clamp(1.75rem, 3vw, 2.25rem);
   line-height: var(--theme-line-height-heading);
   margin: 0 0 8px;
+}
+
+.coffee-beans-workshops__title {
+  font-size: var(--theme-fe-font-size-heading-composition-big);
 }
 
 .coffee-card__description,
@@ -158,9 +166,19 @@
   max-width: none;
 }
 
+.coffee-beans-workshops__description {
+  font-size: var(--theme-fe-font-size-base);
+}
+
 .coffee-beans-workshops__data-list {
-  font-size: var(--theme-fe-font-size-small);
+  font-size: var(--theme-fe-font-size-base);
   margin: 8px 0 0;
+}
+
+.coffee-beans-workshops__info-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 32px;
 }
 
 .coffee-beans-workshops__data-row {
@@ -203,6 +221,10 @@
 }
 
 @media (max-width: 767.98px) {
+  .coffee-beans-workshops__title {
+    font-size: var(--theme-fe-font-size-heading-composition-small);
+  }
+
   .coffee-card-list,
   .wp-block-columns.coffee-card-list {
     gap: 32px;
